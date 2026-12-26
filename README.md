@@ -29,7 +29,7 @@
 | **Right now** | **ML Intern at Inhouse** (virtual try-on) and **Creative Head of KJSSE ACM**. |
 | **Experience** | Three internships across ML, software development and marketing, all within the last year. |
 | **Competitions** | Ranked **2nd of 90** teams in the Smart India Hackathon college round · **Top 12 Finalist** at AfterMath (36 of 250+ teams) · **Top 6** at Nexathon · **Top 6** at GDG Hackathon. |
-| **Academics** | **9.05 CGPA**, with a perfect **10 SGPA** in the latest semester. |
+| **Academics** | **9.23 CGPA**, with a perfect **10 SGPA** in the two latest semesters. |
 | **Looking for** | Internships in **software engineering, AI development, or product engineering**. |
 
 <br />
@@ -38,7 +38,7 @@
 
 <table>
   <tr>
-    <td align="center" width="20%"><h1>10</h1><sub><b>SGPA</b><br/>latest semester<br/>(9.05 CGPA)</sub></td>
+    <td align="center" width="20%"><h1>10</h1><sub><b>SGPA</b><br/>latest semester<br/>(9.23 CGPA)</sub></td>
     <td align="center" width="20%"><h1>2nd</h1><sub><b>of 90 teams</b><br/>SIH college round</sub></td>
     <td align="center" width="20%"><h1>3,800+</h1><sub><b>live ARGO floats</b><br/>rendered at 60 FPS</sub></td>
     <td align="center" width="20%"><h1>3</h1><sub><b>internships</b><br/>ML · SWE · Marketing</sub></td>
